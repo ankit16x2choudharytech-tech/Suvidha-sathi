@@ -1,0 +1,1 @@
+export const RAZORPAY_THEME_COLOR = "#173D32";
