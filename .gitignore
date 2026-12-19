@@ -1,3 +1,5 @@
 node_modules
 
 app/wrangler.deploy.jsonc
+
+app/wrangler.deploy.jsonc
